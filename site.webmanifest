@@ -1,0 +1,18 @@
+{
+"name": "PhantomArtifactVault – Renkli mobil bulmacalar dünyasına giriş yap",
+  "short_name": "PhantomArtifactVault - Renk",
+  "description": "PhantomArtifactVault – mobil bulmaca oyunlarına adanmış bir platform. Jelly Jam: Color Block Puzzle’ın renkli ve rahatlatıcı oynanışını keşfedin, ayrıca diğer etkileyici bulmacalar ve rehberlere göz atın.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "tr",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
